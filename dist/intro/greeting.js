@@ -1,0 +1,9 @@
+import { format } from "date-fns";
+import { fr } from "date-fns/locale";
+function greet(name) {
+    const d = format(new Date(), "EEEE dd MMMM hh:mm", { locale: fr });
+    console.log(`Hello ${name}, on est le ${d} `);
+}
+greet("Fatim");
+greet("Moustapha");
+//# sourceMappingURL=greeting.js.map
