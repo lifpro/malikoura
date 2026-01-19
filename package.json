@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "kajo": "npx tsc",
-    "anisogoma": "node ./dist/intro/greeting.js",
-    "start": "node --loader ts-node/esm src/index.ts"
+    "build": "npx tsc",
+    "start": "node ./dist/chap1/tableaux.js",
+    "start-ts": "node --loader ts-node/esm src/index.ts"
   },
   "keywords": [],
   "author": "",
