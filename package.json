@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "build": "npx tsc",
-    "start": "node ./dist/chap1/tableaux.js",
+    "start": "node ./dist/services/banques.service.js",
     "start-ts": "node --loader ts-node/esm src/index.ts"
   },
   "keywords": [],
