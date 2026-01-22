@@ -2,8 +2,8 @@
   "compilerOptions": {
     "rootDir": "./src",
     "outDir": "./dist",
-    "module": "es2015",
-    "moduleResolution": "bundler",
+    "module": "nodenext",
+    //"moduleResolution": "bundler",
     "target": "esnext",
     "types": [],
     "sourceMap": true,
@@ -13,8 +13,8 @@
     // Stricter Typechecking Options
     "noUncheckedIndexedAccess": true,
     //"exactOptionalPropertyTypes": true,
-    "allowImportingTsExtensions": true,
-    "noEmit": true,
+    // "allowImportingTsExtensions": true,
+    //"noEmit": true,
     // Style Options
 
     "strict": false,
